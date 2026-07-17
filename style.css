@@ -1,0 +1,18 @@
+:root {
+  --warning-color: #c2410c;
+  --light-gray-color: #a7adba;
+  --light-blue-color: #874ced;
+  --green-bg-color: #7cdf0d;
+}
+.text-warning {
+  color: var(--warning-color);
+}
+.text-light-gray {
+  color: var(--light-gray-color);
+}
+.text-blue {
+  color: var(--light-blue-color);
+}
+.bg-green {
+  background-color: var(--green-bg-color);
+}

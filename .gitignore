@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Tailwind generated output
+src/output.css
+
+# Sensitive config files (use .example versions as templates)
+dbcon.php
+crypting_id.php
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+error_log
+
+# Claude Code
+.claude/
